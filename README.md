@@ -6,6 +6,9 @@ This is an offline port of the game that also has no ads.
 The original game is not available anymore since it was made for older Android versions and it used to connect to an API that no longer exists. (That API contained basically all the info the game needed to run, dialogues, exp. data, etc.) So I had to watch YouTube gameplays to restore everything as it was.
 
 This port is compatible with Android 12 or higher (Haven't tried older versions though).
+I've edited some game mechanics to make the game progress faster:
+- Mice spawn every 45 seconds
+- The TOY button has a 2 minute cooldown (it originally had a 90 minute cooldown)
 
 Enjoy this forgotten game!
 
