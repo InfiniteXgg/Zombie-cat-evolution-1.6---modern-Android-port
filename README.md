@@ -12,6 +12,7 @@ I've edited some game mechanics to make the game progress faster:
 
 
 I also made a Spanish translation apk
+
 Enjoy this forgotten game!
 
 -InfiniteXgg
