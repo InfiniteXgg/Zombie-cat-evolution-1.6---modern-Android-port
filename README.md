@@ -11,7 +11,7 @@ I've edited some game mechanics to make the game progress faster:
 - The TOY button has a 2 minute cooldown (it originally had a 90 minute cooldown)
 
 
-I also made a Spanish translation apk
+I also made a Spanish translated apk
 
 Enjoy this forgotten game!
 
