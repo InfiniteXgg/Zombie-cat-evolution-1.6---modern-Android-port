@@ -2,7 +2,7 @@
 Original Google Play description:
 "Zombie Cat is a fun casual zombie-cat raising game where you feed a mouse to the cat and see her evolution 2 alpaca-like creepy creature. It’s mutant is horrifying, creepy yet adorable. Watch the story of the girl's diary behind it as it begins to get more and more horrifying story. A Mind-blowing story will entertain you for weeks! Every time you open the app there will be mice running around her room, click the mouse and feed the rats to the Cat! Keep feeding her and you'll see her evolve into creepy zombie creature...!!!"
 
-This is an offline port of the game that doesn't need internet connection and has no ads.
+This is an offline port of the game that also has no ads.
 The original game is not available anymore since it was made for older Android versions, also it used to connect to an API that no longer exists. (That API contained basically all the info the game needed to run, dialogues, exp. data, etc.) So I had to watch YouTube gameplays to restore everything as it was.
 
 Enjoy this forgotten game!
