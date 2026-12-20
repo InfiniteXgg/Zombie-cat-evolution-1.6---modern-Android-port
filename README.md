@@ -10,6 +10,8 @@ I've edited some game mechanics to make the game progress faster:
 - Mice spawn every 45 seconds
 - The TOY button has a 2 minute cooldown (it originally had a 90 minute cooldown)
 
+
+I also made a Spanish translation apk
 Enjoy this forgotten game!
 
 -InfiniteXgg
